@@ -52,7 +52,7 @@ that counts sense glosses as translations. The changes from the main analysis ar
 We see in this figure compared to the main analysis, there are no longer source language rows near the top of the table with no translations. In addition, there are now 21 counts that exceed 10,000. In many cases, the increased counts are for 'English' as
 the target language (source languages for selected cells: Nynorsk, Persian, Egyptian, Akkadian, Dagbanli, Malayalam). The counts for Northern Sami also increased from negligible to above the truncation threshold for target
 languages of Bokmål, Nynorsk, and English. Aragonese now has many translations to Spanish and New Persian has many to Persian.
-However, for the case of New Persian, we should note that the language item for 'New Persian' ([Q56356571](https://www.wikidata.org/wiki/Q56356571)) has no IETF language tag assigned, and we presume was on this result that the standard for this language is to write the glosses with a language tag of 'fa' which is the
+However, for the case of New Persian, we should note that the language item for 'New Persian' ([Q56356571](https://www.wikidata.org/wiki/Q56356571)) has no IETF language tag assigned, and we presume based on this result that the standard for this language is to write the glosses with a language tag of 'fa' which is the
 IETF language tag of the 'Persian' language item ([Q9168](https://www.wikidata.org/wiki/Q9168)). Besides 'New Persian', 'Hindustani' is the other language presented in the table
 that had no IETF language tag on its language item ([Q11051](https://www.wikidata.org/wiki/Q11051)).
 
