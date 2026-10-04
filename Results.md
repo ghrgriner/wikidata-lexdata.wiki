@@ -11,6 +11,12 @@ The table below provides the untruncated values for the counts truncated in the 
 
 | Language | Target Language | Count (thousands) [a] |
 | :----    | :-----          | -----------------------------: |
+| Bokmål | Nynorsk | 33 |
+| Nynorsk | Bokmål | 32 |
+| English | Italian | 12 |
+| Italian | English | 12 |
+| English | French | 11 |
+| Bokmål | English | 11 |
 
 [a] N senses with >= 1 translation
 
@@ -28,6 +34,27 @@ The table below provides the untruncated values for the counts truncated in the 
 
 | Language | Target Language | Count (thousands) [a] |
 | :----    | :-----          | -----------------------------: |
+| Bokmål | English | 50 |
+| Bokmål | Nynorsk | 33 |
+| Nynorsk | English | 33 |
+| Aragonese | Spanish | 33 |
+| Nynorsk | Bokmål | 32 |
+| French | English | 30 |
+| Egyptian | English | 18 |
+| Sumerian | English | 17 |
+| Akkadian | English | 16 |
+| Danish | English | 15 |
+| German | English | 15 |
+| Japanese | English | 14 |
+| English | Italian | 12 |
+| Italian | English | 12 |
+| Malayalam | English | 12 |
+| Dagbanli | English | 11 |
+| English | French | 11 |
+| Persian | English | 11 |
+| Northern Sami | Bokmål | 10 |
+| Northern Sami | Nynorsk | 10 |
+| Northern Sami | English | 10 |
 
 [a] N senses with >= 1 translation
 
