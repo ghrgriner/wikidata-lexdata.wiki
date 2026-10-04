@@ -60,34 +60,35 @@ that had no IETF language tag on its language item ([Q11051](https://www.wikidat
 presented on this page. The footnote indicates 21 counts above 10,000 were truncated and the footnote is updated to note that
 in this figure sense glosses in the target language count as translations. The other important differences are noted in the text of this section.](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/tr_glsense_heatmap.png)
 
-### Truncated counts
+### Untruncated counts and English Wiktionary counts
 The table below provides the untruncated values for the counts truncated in the above heatmap.
 
-| Language | Target Language | Count (thousands) [a] |
-| :----    | :-----          | -----------------------------: |
-| Bokmål | English | 50 |
-| Bokmål | Nynorsk | 33 |
-| Nynorsk | English | 33 |
-| Aragonese | Spanish | 33 |
-| Nynorsk | Bokmål | 32 |
-| French | English | 30 |
-| Egyptian | English | 18 |
-| Sumerian | English | 17 |
-| Akkadian | English | 16 |
-| Danish | English | 15 |
-| German | English | 15 |
-| Japanese | English | 14 |
-| English | Italian | 12 |
-| Italian | English | 12 |
-| Malayalam | English | 12 |
-| Dagbanli | English | 11 |
-| English | French | 11 |
-| Persian | English | 11 |
-| Northern Sami | Bokmål | 10 |
-| Northern Sami | Nynorsk | 10 |
-| Northern Sami | English | 10 |
+| Language | Target Language | Wikidata Count (thousands) [a] | enWK Count (thousands)  [b]
+| :----    | :-----          | -----------------------------: | --------------------------: |
+| Bokmål | English | 50 | 30  |
+| Bokmål | Nynorsk | 33 | n/a |
+| Nynorsk | English | 33 | 28 |
+| Aragonese | Spanish | 33 | n/a |
+| Nynorsk | Bokmål | 32 | n/a |
+| French | English | 30 | 120  |
+| Egyptian | English | 18 | 8 |
+| Sumerian | English | 17 | 2 |
+| Akkadian | English | 16 | 1 |
+| Danish | English | 15 | 34  |
+| German | English | 15 | 118  |
+| Japanese | English | 14 | 138 |
+| English | Italian | 12 | n/a |
+| Italian | English | 12 | 164 |
+| Malayalam | English | 12 | 16 |
+| Dagbanli | English | 11 |  0  |
+| English | French | 11 | n/a   |
+| Persian | English | 11 | 25 |
+| Northern Sami | Bokmål | 10 | n/a |
+| Northern Sami | Nynorsk | 10 | n/a |
+| Northern Sami | English | 10 |   5 |
 
 [a] N senses with >= 1 translation
+[b] For rows where English is the target language, this reports the number of gloss definitions on 4 October 2026 from https://en.wiktionary.org/wiki/Wiktionary:Statistics.
 
 # Resource use
 TBD
