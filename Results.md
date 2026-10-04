@@ -2,9 +2,9 @@
 
 ## Main analysis
 
-The heat map below presents the number of senses with at least one translation to each target language. The post-processed query output used to create the heatmap is available at [output/count_tr_sense_top_langs_pp.tsv](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/count_tr_sense_top_langs_pp.tsv).
+The heat map below presents the number of senses with at least one translation to each target language in the main analysis. The post-processed query output used to create the heatmap is available at [output/count_tr_sense_top_langs_pp.tsv](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/count_tr_sense_top_langs_pp.tsv).
 
-![Heat map of number of senses with at least one translation to target language. The vertical axis is the fifty languages with the most senses in Wikidata. Portuguese has the most senses and is the first row. The horizontal axis are the same fifty target languages. Most of the 'heat' (counts) is concentrated in the upper left corner of the figure and falls off after the first 20 languages. However, there are also languages in the first twenty that have little to no translations (Aragonese, Persian, Egyptian). The footnote indicates counts above 10,000 were truncated. The highest counts were between Bokmål and Nynorsk ~32-33k in each direction. The next highest truncated counts were between Italian and English in both directions (~12k).](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/tr_sense_heatmap.png)
+![Heat map of number of senses with at least one translation to target language. The vertical axis is the fifty languages with the most senses in Wikidata. Portuguese has the most senses and is the first row. The horizontal axis are the same fifty target languages. Most of the 'heat' (counts) is concentrated in the upper left corner of the figure and falls off after the first 20 languages. However, there are also languages in the first twenty that have little to no translations (Aragonese, Persian, Egyptian). The footnote indicates 6 counts above 10,000 were truncated.](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/tr_sense_heatmap.png)
 
 ### Truncated counts
 The table below provides the untruncated values for the counts truncated in the above heatmap.
@@ -24,10 +24,33 @@ The table below provides the untruncated values for the counts truncated in the 
 TBD
 
 ## Sensitivity analysis: count matches from synonyms of source sense
-TBD
+
+The table below gives the source- by target-language combinations with the greatest
+increase in counts in the sensitivity analysis that also considers matches from synonyms of the
+source sense.
+
+| Language | Target Language | Count - Sensitivity Analysis | Count - Increase from Main Analysis |
+| :----    | :----   | ---: | ---: |
+| Japanese | English | 9364 | 344 |
+| Japanese | German  | 4922 | 248 |
+| Japanese | Swedish | 4218 | 239 |
 
 ## Sensitivity analysis: count sense glosses as translations
-TBD
+
+The heat map below presents the number of senses with at least one translation to each target language in the sensitivity analysis
+that counts sense glosses as translations. The changes from the main analysis are best visualized by downloading both figures and toggling between them in a graphics program. The post-processed query output used to create the heatmap is available at
+[output/count_tr_glsense_top_langs_pp.tsv](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/count_tr_glsense_top_langs_pp.tsv).
+
+We see in this figure compared to the main analysis, there are no longer source language rows near the top of the table with no translations. In addition, there are now 21 counts that exceed 10,000. In many cases, the increased counts are for 'English' as
+the target language (source languages for selected cells: Nynorsk, Persian, Egyptian, Akkadian, Dagbanli, Malayalam). The counts for Northern Sami also increased from negligible to above the truncation threshold for target
+languages of Bokmål, Nynorsk, and English. Aragonese now has many translations to Spanish and New Persian has many to Persian.
+However, for the case of New Persian, we should note that the language item for 'New Persian' (Qxxxx) has no IETF language tag assigned, and we presume the standard for this language is to write the glosses with a language tag of 'fa' which is the
+IETF language tag of the 'Persian' language item. Besides 'New Persian', 'Hindustani' is the other language presented in the table
+that had no IETF language tag on its language item.
+
+![Heat map of number of senses with at least one translation to target language. The layout is identical to the first heat map 
+presented on this page. The footnote indicates 21 counts above 10,000 were truncated and the footnote is updated to note that
+in this figure sense glosses in the target language count as translations. The other important differences are noted in the text of this section.](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/tr_glsense_heatmap.png)
 
 ### Truncated counts
 The table below provides the untruncated values for the counts truncated in the above heatmap.
