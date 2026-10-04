@@ -21,7 +21,15 @@ The table below provides the untruncated values for the counts truncated in the 
 [a] N senses with >= 1 translation
 
 ## Sensitivity analysis: count matches using reverse translation path
-TBD
+
+The source- by target-language combination with the greatest number of senses that
+have a 'translation' property path from the target language and not to the target language
+is English to Italian (n=219). Note that this does not imply the overall translation counts
+would increase by this amount if we modified the criteria to include paths from the target
+language because the target senses might be counted as translations through other properties already.
+
+The post-processed file with these counts is the same file that has the main analysis results:
+[output/count_tr_sense_top_langs_pp.tsv](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/count_tr_sense_top_langs_pp.tsv).
 
 ## Sensitivity analysis: count matches from synonyms of source sense
 
@@ -44,9 +52,9 @@ that counts sense glosses as translations. The changes from the main analysis ar
 We see in this figure compared to the main analysis, there are no longer source language rows near the top of the table with no translations. In addition, there are now 21 counts that exceed 10,000. In many cases, the increased counts are for 'English' as
 the target language (source languages for selected cells: Nynorsk, Persian, Egyptian, Akkadian, Dagbanli, Malayalam). The counts for Northern Sami also increased from negligible to above the truncation threshold for target
 languages of Bokmål, Nynorsk, and English. Aragonese now has many translations to Spanish and New Persian has many to Persian.
-However, for the case of New Persian, we should note that the language item for 'New Persian' (Qxxxx) has no IETF language tag assigned, and we presume the standard for this language is to write the glosses with a language tag of 'fa' which is the
-IETF language tag of the 'Persian' language item. Besides 'New Persian', 'Hindustani' is the other language presented in the table
-that had no IETF language tag on its language item.
+However, for the case of New Persian, we should note that the language item for 'New Persian' ([Q56356571](https://www.wikidata.org/wiki/Q56356571)) has no IETF language tag assigned, and we presume was on this result that the standard for this language is to write the glosses with a language tag of 'fa' which is the
+IETF language tag of the 'Persian' language item ([Q9168](https://www.wikidata.org/wiki/Q9168)). Besides 'New Persian', 'Hindustani' is the other language presented in the table
+that had no IETF language tag on its language item ([Q11051](https://www.wikidata.org/wiki/Q11051)).
 
 ![Heat map of number of senses with at least one translation to target language. The layout is identical to the first heat map 
 presented on this page. The footnote indicates 21 counts above 10,000 were truncated and the footnote is updated to note that
