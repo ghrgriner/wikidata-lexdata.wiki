@@ -1,3 +1,24 @@
-The heat map below presents the number of senses with at least one translation to the target language. The post-processed query output used to create the heatmap is available at [output/count_tr_sense_top_langs_pp.tsv](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/count_tr_sense_top_langs_pp.tsv).
+# Translation counts
+
+### Main analysis
+
+The heat map below presents the number of senses with at least one translation to each target language. The post-processed query output used to create the heatmap is available at [output/count_tr_sense_top_langs_pp.tsv](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/count_tr_sense_top_langs_pp.tsv).
 
 ![Heat map of number of senses with at least one translation to target language. The vertical axis is the fifty languages with the most senses in Wikidata. Portuguese has the most senses and is the first row. The horizontal axis are the same fifty target languages. Most of the 'heat' (counts) is concentrated in the upper left corner of the figure and falls off after the first 20 languages. However, there are also languages in the first twenty that have little to no translations (Aragonese, Persian, Egyptian). The footnote indicates counts above 10,000 were truncated. The highest counts were between Bokmål and Nynorsk ~32-33k in each direction. The next highest truncated counts were between Italian and English in both directions (~12k).](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/tr_sense_heatmap.png)
+
+### Sensitivity analysis: count matches using reverse translation path
+TBD
+
+### Sensitivity analysis: count matches from synonyms of source sense
+TBD
+
+### Sensitivity analysis: count sense glosses as translations
+TBD
+
+# Resource use
+
+| Analysis | Run time | Memory use |
+| :----    | :----    | :----      |
+| Main analysis and sensitivity analysis using reverse translation path |       |       |
+| Sensitivity analysis counting matches from synonyms of source sense   |       |       |
+| Sensitivity analysis counting sense glosses as translations           |       |       |
