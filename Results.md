@@ -90,6 +90,7 @@ The table below provides the untruncated values for the counts truncated in the 
 [a] N senses with >= 1 translation
 
 # Resource use
+TBD
 
 | Analysis | Run time | Memory use |
 | :----    | :----    | :----      |
