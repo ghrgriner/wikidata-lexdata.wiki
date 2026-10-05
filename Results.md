@@ -91,14 +91,17 @@ the target language are more than 10,000 in the English Wiktionary.
 | Northern Sami | English | 10 |   5 |
 
 enWK = English-language Wiktionary
+
 [a] N senses with >= 1 translation
+
 [b] For rows where English is the target language, this reports the number of gloss definitions on 4 October 2026 from https://en.wiktionary.org/wiki/Wiktionary:Statistics.
 
 # Resource use
-TBD
 
-| Analysis | Run time | Memory use |
+| Analysis | Run time (minutes) | Memory use (G) [a] |
 | :----    | :----    | :----      |
-| Main analysis and sensitivity analysis using reverse translation path |       |       |
-| Sensitivity analysis counting matches from synonyms of source sense   |       |       |
-| Sensitivity analysis counting sense glosses as translations           |       |       |
+| Main analysis and sensitivity analysis using reverse translation path |  58.5 | VIRT: 29.4, RES: 9.9, SHR: 8.3 |
+| Sensitivity analysis counting matches from synonyms of source sense   |  67.9 | similar to above |
+| Sensitivity analysis counting sense glosses as translations           |  72.4 | similar to above |
+
+[a] From inspecting memory use while the program was running.
