@@ -62,6 +62,9 @@ in this figure sense glosses in the target language count as translations. The o
 
 ### Untruncated counts and English Wiktionary counts
 The table below provides the untruncated values for the counts truncated in the above heatmap.
+The corresponding counts from English-language Wiktionary are also provided. Note that there
+are 69 other languages not listed in the table where the translation counts to English as
+the target language are more than 10,000 in the English Wiktionary.
 
 | Language | Target Language | Wikidata Count (thousands) [a] | enWK Count (thousands)  [b]
 | :----    | :-----          | -----------------------------: | --------------------------: |
@@ -87,6 +90,7 @@ The table below provides the untruncated values for the counts truncated in the 
 | Northern Sami | Nynorsk | 10 | n/a |
 | Northern Sami | English | 10 |   5 |
 
+enWK = English-language Wiktionary
 [a] N senses with >= 1 translation
 [b] For rows where English is the target language, this reports the number of gloss definitions on 4 October 2026 from https://en.wiktionary.org/wiki/Wiktionary:Statistics.
 
