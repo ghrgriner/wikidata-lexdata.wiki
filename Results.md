@@ -43,6 +43,8 @@ source sense.
 | Japanese | German  | 4922 | 248 |
 | Japanese | Swedish | 4218 | 239 |
 
+The post-processed query output used to generate the table is available at [output/count_tr_synsense_top_langs_pp.tsv](https://github.com/ghrgriner/wikidata-lexdata/blob/main/output/count_tr_synsense_top_langs_pp.tsv).
+
 ## Sensitivity analysis: count sense glosses as translations
 
 The heat map below presents the number of senses with at least one translation to each target language in the sensitivity analysis
