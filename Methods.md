@@ -22,21 +22,29 @@ We counted as a translation any sense in the target language meeting any one of 
 
 For each property, we counted the number of source language senses that have at least one matching sense in the target language. We also counted the number of source language senses where any property was met.
 
+The query used is [here](https://github.com/ghrgriner/wikidata-lexdata/blob/main/src/count_tr_sense_top_langs.rq).
+
 ### Sensitivity analysis: count matches using reverse translation path
 
 As a sensitivity analysis we also considered as translations:
 * target senses where there is a directed path of length 1 from the target sense to the source sense using the 'translation' property ([P5972](https://www.wikidata.org/wiki/Property:P5972))
 
-We counted senses where the previous bullet is met (target to source path) and the corresponding bullet (source to target path) was not met. Note that neither of these sensitivity counts is reported in the 'any property matches' counts.
+We counted senses where the previous bullet is met (target to source path) and the corresponding bullet (source to target path) was not met. Note that neither of these sensitivity counts is reported in the 'any property met' counts.
+
+The query used is the same query used for the main analysis.
 
 ### Sensitivity analysis: count matches from synonyms of source sense
 
 As a second sensitivity analysis, we considered a source sense as having a translation if the target language match could be found either from the source sense (as in the main analysis) or on a synonym of the source sense. That is, we extended the paths from the main analysis to allow a path of length 0 or 1 using the 'synonym' property ([P5973](https://www.wikidata.org/wiki/Property:P5973)). 
 
+The query used is [here](https://github.com/ghrgriner/wikidata-lexdata/blob/main/src/count_tr_synsense_top_langs.rq).
+
 ### Sensitivity analysis: count sense glosses as translations
 
 As a third sensitivity analysis, we extended the main analysis by also considering a translation to be present when the source sense that had a gloss in the target language. To determine this we extracted the language tags from the multilingual text label (`rdfs:label`) for the sense. The matching tag for each target language was identified using the 'IETF language tag' property ([P305](https://www.wikidata.org/wiki/Property:P305)) on the language item.
 
+The query used is [here](https://github.com/ghrgriner/wikidata-lexdata/blob/main/src/count_tr_glsense_top_langs.rq).
+
 ### Results presentation
 
-Results are presented as heat maps for the 'any property matches' count for the main analysis and sensitivity analysis that includes sense glosses as translations. In each heat map, counts over 10,000 are truncated at 10,000 for presentation. For counts where truncation occurs, untruncated counts are presented in a table rounded to the nearest thousand.
+Results are presented as heat maps for the 'any property met' count for the main analysis and sensitivity analysis that includes sense glosses as translations. In each heat map, counts over 10,000 are truncated at 10,000 for presentation. For counts where truncation occurs, untruncated counts are presented in a table rounded to the nearest thousand.
