@@ -1,11 +1,17 @@
 
 Note that below we use the term _translation_ to refer to target senses that meet one of several properties including the 'translation' property ([P5972](https://www.wikidata.org/wiki/Property:P5972)). We use the term _'translation' property_ when only the latter is meant.
 
-### Data extraction and computing environment
+### Computing environment
 
-We performed the analysis on a local RDF database using downloaded data. The primary data file used was the `latest-lexemes.ttl.bz2` Wikidata dump file available at https://dumps.wikimedia.org/wikidatawiki/entities/. The file was retrieved 21 September 2026.
+We performed the analysis on a local RDF database using downloaded data.
 
-The analysis was conducted on a laptop with AMD Ryzen 7 7730U processor (8 cores, 16 threads) with Radeon Graphics and 16G RAM on Debian 13 (Trixie). The Turtle files were loaded into an Apache Jena v6.2.0 database. The counts were generated via SPARQL queries using the `tdb2.tdbquery` command. Post-processing was performed in Python using the `pandas` package. Heat maps were created in R using the `ggplot2` package. For the sensitivity analysis that included gloss senses, we needed the 'IETF language tag' property ([P305](https://www.wikidata.org/wiki/Property:P305)) for each language in our local database. We created a Turtle file with the necessary statements by querying the Wikidata Query Service (WDQS) using `curl` and this file was also loaded into the Apache Jena database. An example script for the P305 extraction is [here](https://github.com/ghrgriner/wikidata-lexdata/blob/main/src/extract_P305_using_curl.sh). Labels were obtained by running a query on the WDQS website and saving the output as a tab-delimited file. The extracted labels were not loaded into the local RDF database and instead were merged when post-processing the counts. The retrieval date for the WDQS queries was 3 October 2026.
+The analysis was conducted on a laptop with AMD Ryzen 7 7730U processor (8 cores, 16 threads) with Radeon Graphics and 16G RAM on Debian 13 (Trixie). The Turtle files were loaded into an Apache Jena (v6.2.0) database. The counts were generated via SPARQL queries using the `tdb2.tdbquery` command. Post-processing was performed in Python (v3.13.5) using the `pandas` package (v2.2.3). Heat maps were created in R (v4.5.0) using the `ggplot2` package (v3.5.2).
+
+### Data extraction
+
+The primary data file used was the `latest-lexemes.ttl.bz2` Wikidata dump file available at https://dumps.wikimedia.org/wikidatawiki/entities/. The file was retrieved 21 September 2026.
+
+For the sensitivity analysis that included gloss senses, we needed the 'IETF language tag' property ([P305](https://www.wikidata.org/wiki/Property:P305)) for each language in our local database. We created a Turtle file with the necessary statements by querying the Wikidata Query Service (WDQS) using `curl` and this file was also loaded into the Apache Jena database. An example script for the P305 extraction is [here](https://github.com/ghrgriner/wikidata-lexdata/blob/main/src/extract_P305_using_curl.sh). Labels were obtained by running a query on the WDQS website and saving the output as a tab-delimited file. The extracted labels were not loaded into the local RDF database and instead were merged when post-processing the counts. The retrieval date for the WDQS queries was 3 October 2026.
 
 ### Main analysis
 
