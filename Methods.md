@@ -19,12 +19,12 @@ We selected the fifty languages most frequently used on senses. We used each lan
 
 We counted as a translation any sense in the target language meeting any one of the following five criteria.
 
-* the source sense and the target sense have the same object for any of the following properties:
+* The source sense and the target sense have the same object for any of the following properties:
   * 'item for this sense' ([P5137](https://www.wikidata.org/wiki/Property:P5137))
   * 'demonym of' ([P6271](https://www.wikidata.org/wiki/Property:P6271))
   * 'predicate for' ([P9970](https://www.wikidata.org/wiki/Property:P9970))
-* there is a directed path of length 1 from the source sense to the target sense using the 'translation' property ([P5972](https://www.wikidata.org/wiki/Property:P5972))
-* there is a directed path of length 1 or 2 from the source sense to the target sense using the 'translation' property
+* There is a directed path of length 1 from the source sense to the target sense using the 'translation' property ([P5972](https://www.wikidata.org/wiki/Property:P5972)).
+* There is a directed path of length 1 or 2 from the source sense to the target sense using the 'translation' property.
 
 For each property, we counted the number of source language senses that have at least one matching sense in the target language. We also counted the number of source language senses where any property was met.
 
