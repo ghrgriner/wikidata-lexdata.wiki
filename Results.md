@@ -104,7 +104,7 @@ The Wikidata lexicographical data dump file was 0.7G zipped (bz2) and 7.8G unzip
 
 | Analysis | Run time (minutes) | Memory use (G) [a] |
 | :----    | :----    | :----      |
-| Main analysis and sensitivity analysis using reverse translation path |  58.5 | VIRT: 29.4, RES: 9.9, SHR: 8.3 |
+| Main analysis and sensitivity analysis using reverse translation path |  58.5 | 9.9 |
 | Sensitivity analysis counting matches from synonyms of source sense   |  67.9 | similar to above |
 | Sensitivity analysis counting sense glosses as translations           |  72.4 | similar to above |
 
