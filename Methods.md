@@ -9,9 +9,9 @@ The analysis was conducted on a laptop running Debian 13. (TBD: memory, CPU). Th
 
 ### Main analysis
 
-We selected the fifty languages most frequently used on senses. We used each language as the source language and target language for translations so that we evaluated translation counts for 50*49 = 2450 source to target language combinations. (TBD: clean up past tense vs present tense)
+We selected the fifty languages most frequently used on senses. We used each language as the source language and target language for translations so that we evaluated translation counts for 50*49 = 2450 source to target language combinations.
 
-We count as a translation any sense in the target language meeting any one of the following five criteria.
+We counted as a translation any sense in the target language meeting any one of the following five criteria.
 
 * the source sense and the target sense have the same object for any of the following properties:
   * 'item for this sense' ([P5137](https://www.wikidata.org/wiki/Property:P5137))
@@ -20,7 +20,7 @@ We count as a translation any sense in the target language meeting any one of th
 * there is a directed path of length 1 from the source sense to the target sense using the 'translation' property ([P5972](https://www.wikidata.org/wiki/Property:P5972))
 * there is a directed path of length 1 or 2 from the source sense to the target sense using the 'translation' property
 
-For each property, we count the number of source language senses that have at least one matching sense in the target language. We also count the number of source language senses where any property was met.
+For each property, we counted the number of source language senses that have at least one matching sense in the target language. We also counted the number of source language senses where any property was met.
 
 ### Sensitivity analysis: count matches using reverse translation path
 
