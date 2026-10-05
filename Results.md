@@ -98,6 +98,8 @@ enWK = English-language Wiktionary
 
 # Resource use
 
+The Wikidata lexicographical data dump file was 0.7G zipped (bz2) and 7.8G unzipped. The Apache Jena database after loading the lexicographical data was 35G.
+
 | Analysis | Run time (minutes) | Memory use (G) [a] |
 | :----    | :----    | :----      |
 | Main analysis and sensitivity analysis using reverse translation path |  58.5 | VIRT: 29.4, RES: 9.9, SHR: 8.3 |
