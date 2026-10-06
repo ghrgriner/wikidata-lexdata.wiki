@@ -26,7 +26,7 @@ We counted as a translation any sense in the target language meeting any one of 
 * There is a directed path of length 1 from the source sense to the target sense using the 'translation' property ([P5972](https://www.wikidata.org/wiki/Property:P5972)).
 * There is a directed path of length 1 or 2 from the source sense to the target sense using the 'translation' property.
 
-For each property, we counted the number of source language senses that have at least one matching sense in the target language. We also counted the number of source language senses where any property was met.
+For each property, we counted the number of source language senses that have at least one matching sense in the target language. We also counted the number of source language senses where any property was met. Only 'truthy' statements were considered. (Note that there is a theoretical problem with using 'truthy' statements for the 'translation' property, but this currently only affects one translation. See here (link TBD) for a discussion.)
 
 The query used is [here](https://github.com/ghrgriner/wikidata-lexdata/blob/main/src/count_tr_sense_top_langs.rq).
 
