@@ -100,11 +100,13 @@ enWK = English-language Wiktionary
 
 # Resource use
 
-The Wikidata lexicographical data dump file was 0.7G zipped (bz2) and 7.8G unzipped. The Apache Jena database after loading the lexicographical data was 35G.
+The Wikidata lexicographical data dump file was 0.7G zipped (bz2) and 7.8G unzipped. The Apache Jena database after loading the lexicographical data was 35G. The data presented in the table are for queries run using the `tdb2.tdbquery` command except
+where the Fuseki server is indicated.
 
 | Analysis | Run time (minutes) | Memory use (G) [a] |
 | :----    | :----    | :----      |
 | Main analysis and sensitivity analysis using reverse translation path |  58.5 | 9.9 |
+| Main analysis and sensitivity analysis using reverse translation path (Fuseki) |  57.5 | similar to above |
 | Sensitivity analysis counting matches from synonyms of source sense   |  67.9 | similar to above |
 | Sensitivity analysis counting sense glosses as translations           |  72.4 | similar to above |
 
