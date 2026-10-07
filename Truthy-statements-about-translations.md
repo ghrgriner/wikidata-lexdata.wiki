@@ -2,6 +2,8 @@
 
 There is a theoretical problem with using truthy statements for translations. In brief, the problem is that any assigned rank presumably is meant to apply within the target language of the translation, but the software treats the rank as applicable to all translations. Fortunately, in practice this is not an issue, as `PreferredRank` is used only twice on all translation properties. However, it's something worth keeping an eye on as more data is added.
 
+There is a similar theoretical problem with the 'false friend' property ([P5976](https://www.wikidata.org/wiki/Property:P5976)), but this currently has no records with `PreferredRank` assigned.
+
 ## Details
 
 We provide here a bit more details about 'truthy' statements for readers who are not familiar. All statements can be assigned a rank of
