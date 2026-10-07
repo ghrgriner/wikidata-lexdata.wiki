@@ -10,5 +10,11 @@ We provide here a bit more details about 'truthy' statements for readers who are
 The [Wikidata SPARQL tutorial](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial) uses the example of the U.S. capital. The current capital is Washington D.C. (and this has `PreferredRank` assigned), but previous capitals were Philadelphia and New York City. So the pattern `wd:Q30 wdt:P30 ?o` matches one item, and the pattern `wd:Q30 p:P30 ?o` matches three items. In the Mediawiki database, each of the three statements has qualifiers attached (such as 'start time' for all three and 'end time' for the statements about the two previous capitals).
 
 ## Query
-
-TBD
+The below query returns the two senses that assign a translation `PreferredRank`.
+```
+select ?sense
+where {
+  ?sense a ontolex:LexicalSense ;
+         p:P5972 [ wikibase:rank wikibase:PreferredRank ] .         
+}
+```
